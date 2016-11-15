@@ -24,47 +24,6 @@ USC Radio Interactive is excited to help make music creation more accessible.  W
 
 ---
 
-## Getting Started
-
-The team prefers [Carthage](https://github.com/Carthage/Carthage) more than Cocoapods. You will need [Homebrew](http://brew.sh/) to install [Carthage](https://github.com/Carthage/Carthage).
-
-**Step 1** - Install Homebrew
-
-[Homebrew](http://brew.sh/)
-
-
-**Step 2** - Install Carthage
-
-```language-powerbash
-brew install carthage
-```
-
-**Step 3** - Install libraries and frameworks
-
-```language-powerbash
-carthage update --platform ios
-```
-
----
-
-
-## Libraries
-
-- [AudioKit](https://github.com/audiokit/AudioKit) - The best library for managing MIDI, synthesis, and sound.
-- [MagicalRecord](https://github.com/magicalpanda/MagicalRecord/) - This library is aimed at simplifying CoreData.  It borrows from the simplicity of ActiveRecord found in Ruby on Rails.
-- [ReactiveCocoa](https://github.com/ReactiveCocoa/ReactiveCocoa) - ReactiveCocoa is designed to help simplify messaging.
-
----
-
-## Troubleshooting
-
-If Carthage update is not working, try this.
-```language-powerbash
-carthage bootstrap --platform ios  --no-use-binaries
-```
-
----
-
 # Resources
 
 
